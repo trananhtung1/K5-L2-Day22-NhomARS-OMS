@@ -2,17 +2,17 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm
-- Level và ca
-- Mã gói đề
-- URL fork
+- Tên nhóm: ARS
+- Level và ca: L2, ca chiều
+- Mã gói đề: `class-b-student`
+- URL fork: https://github.com/trananhtung1/K5-L2-Day22-NhomARS-OMS
 
 ## Thành viên
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
+| 1 | Trần Anh Tùng | 2A202603280 | Người 1: OMS job 1 và 3; Pose job 1; gán độc lập OMS `w08`, `w17` và Pose `w08`, `w13`, `w20`; điều phối export OMS |
+| 2 | Phan Hải Đăng | 2A202603229 | Người 2: OMS job 2 và 4; Pose job 2; gán độc lập OMS `w11`, `w13`, `w15`; điều phối Pose, QC và review log |
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |

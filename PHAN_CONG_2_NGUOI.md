@@ -6,8 +6,8 @@
 
 | Ký hiệu | Họ tên | MSSV | Trách nhiệm điều phối |
 |---|---|---|---|
-| Người 1 | Điền họ tên | Điền MSSV | Điều phối task OMS, ghép và xuất OMS trước/sau review |
-| Người 2 | Điền họ tên | Điền MSSV | Điều phối task Pose, QC, review log và kiểm bài nộp |
+| Người 1 | Trần Anh Tùng | 2A202603280 | Điều phối task OMS, ghép và xuất OMS trước/sau review |
+| Người 2 | Phan Hải Đăng | 2A202603229 | Điều phối task Pose, QC, review log và kiểm bài nộp |
 
 Hai người đều phải gán nhãn, gán độc lập, review chéo và viết báo cáo cá nhân. Sau khi chốt phân công, cập nhật cùng thông tin vào `TEAM.md`.
 
