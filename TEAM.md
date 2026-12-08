@@ -6,6 +6,7 @@
 - Level và ca: L2, ca chiều
 - Mã gói đề: `class-b-student`
 - URL fork: https://github.com/trananhtung1/K5-L2-Day22-NhomARS-OMS
+- Quy mô: 2 thành viên, theo hướng dẫn trực tiếp trên lớp cho phép nhóm 1–5 người
 
 ## Thành viên
 

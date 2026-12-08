@@ -1,6 +1,6 @@
 # Phân công bài lab OMS — nhóm 2 người
 
-> Đề gốc quy định nhóm 4–5 người. Nhóm cần xác nhận với Coach rằng được phép làm 2 người và ghi việc này trong báo cáo nhóm.
+> Tài liệu starter ghi nhóm 4–5 người; hướng dẫn trực tiếp trên lớp cho phép nhóm 1–5 người. Nhóm ARS chọn làm 2 người và ghi rõ ngoại lệ này trong hồ sơ.
 
 ## 1. Thành viên
 
@@ -91,7 +91,7 @@ Sau khi cả hai phía đã export, đối chiếu box, lớp, thuộc tính, ph
 
 ## 7. Trình tự thực hiện
 
-- [ ] Xác nhận với Coach việc làm nhóm 2 người.
+- [x] Xác nhận quy mô theo hướng dẫn trực tiếp trên lớp: nhóm 1–5 người.
 - [ ] Điền tên và MSSV ở file này và `TEAM.md`.
 - [ ] Cả hai cùng xem 4 ảnh calibration và thống nhất guideline.
 - [ ] Tạo task OMS chính: 20 ảnh, segment size 5, overlap 0; nạp noisy prelabel.

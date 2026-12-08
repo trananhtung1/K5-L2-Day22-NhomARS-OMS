@@ -45,11 +45,12 @@ box ≤ 5% và độ chính xác thuộc tính ≥ 98% theo rubric.
 
 Phân công chi tiết ở [`TEAM.md`](../../TEAM.md) và
 [`PHAN_CONG_2_NGUOI.md`](../../PHAN_CONG_2_NGUOI.md). Nhóm được thực hiện bởi
-hai thành viên; cần Coach xác nhận ngoại lệ so với quy mô 4–5 người trong đề.
+hai thành viên theo hướng dẫn trực tiếp trên lớp cho phép nhóm 1–5 người.
 Vì vậy, `verify-submission` của starter hiện dừng tại thông báo
 `TEAM.md: list 4 or 5 members`; khi tạm bỏ qua riêng điều kiện roster trong bộ
 nhớ, toàn bộ kiểm tra manifest, CSV, XML, schema cuối và liên kết Pose–OMS đều
-đạt. Nhóm không thêm thành viên giả để vượt qua điều kiện này.
+đạt. Đây là độ lệch giữa checker trong starter và yêu cầu giảng viên công bố
+trên lớp; nhóm giữ đúng hai thành viên thực tế và không thêm thành viên giả.
 
 Các lệnh chạy lại từ gốc repo:
 
