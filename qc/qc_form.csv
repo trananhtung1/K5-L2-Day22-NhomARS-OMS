@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"Bản after có 20 person trên 20 ảnh; hai thành viên đã kiểm lại ảnh gốc và bản gán chéo.","Trần Anh Tùng; Phan Hải Đăng"
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"Bản after có 14 child_seat; các ghế trống tại w06, w07, w09, w16, w17 và w20 đã được kiểm bằng mắt.","Trần Anh Tùng; Phan Hải Đăng"
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Chỉ dùng S3/S4/S5; checker không báo E_SEAT_LAYOUT; person và child_seat cùng seat là trường hợp hợp lệ.","Trần Anh Tùng; Phan Hải Đăng"
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"Tám ảnh w04, w05, w08, w13, w15, w17, w18, w20 đã được hai người xác nhận trẻ và bật can_review.","Trần Anh Tùng; Phan Hải Đăng"
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Hai thành viên đã đối chiếu từng person với ảnh gốc; dùng unknown khi thiếu bằng chứng và không suy dây qua vùng bị che.","Trần Anh Tùng; Phan Hải Đăng"
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"Năm item tại w10, w12, w13, w16, w19 đã được kiểm lại trên ảnh gốc.","Trần Anh Tùng; Phan Hải Đăng"
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Hai lượt OMS độc lập trên w08, w11, w13, w15, w17 có thuộc tính khớp và IoU đối chiếu từ 0.812 đến 0.988; hai reviewer chấp thuận bản chính.","Trần Anh Tùng; Phan Hải Đăng"
+8,Đã lưu và export XML đủ thuộc tính?,yes,"exports/before và exports/after đều có OMS 20 ảnh, Pose 8 ảnh; checker after có 0 ERROR.","Trần Anh Tùng; Phan Hải Đăng"
